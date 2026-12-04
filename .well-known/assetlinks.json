@@ -1,1 +1,8 @@
-
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.namakamu.clarityos",
+        "sha256_cert_fingerprints": ["A5:DB:3B:21:BA:4A:A1:6C:49:F1:85:67:2F:D6:02:39:F0:8C:B3:AB:3F:79:C8:BB:36:4E:0C:07:C7:E3:72:62"]
+      }
+    }]
